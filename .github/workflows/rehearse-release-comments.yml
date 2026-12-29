@@ -1,0 +1,11 @@
+name: Rehearse release comments (list only)
+on:
+  push:
+    branches: [rehearse/release-comments]
+permissions:
+  contents: read
+jobs:
+  list:
+    uses: ./.github/workflows/comment-on-released-threads.yml
+    with:
+      mageos_release: 4.2.0
